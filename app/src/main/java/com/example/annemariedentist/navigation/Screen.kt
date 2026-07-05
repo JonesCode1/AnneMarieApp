@@ -1,8 +1,7 @@
-package com.example.annemariedentist.navigation
-
 sealed class Screen(val route: String) {
-
-    object Home : Screen("home")
-
-    object Login : Screen("profile")
+    object Login        : Screen("login")
+    object Home         : Screen("main")
+    object Appointments : Screen("appointments")
+    object Chat         : Screen("chat")
+    object Profile      : Screen("profile")
 }

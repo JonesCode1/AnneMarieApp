@@ -134,7 +134,7 @@ fun LoginScreen(
 
             OutlinedButton(
                 onClick = {
-                    navController.navigate("home")
+                    navController.navigate("main")
                 },
                 modifier = Modifier
                     .fillMaxWidth()
